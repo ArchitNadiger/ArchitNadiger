@@ -1,27 +1,29 @@
 # Hi, I'm Archit Nadiger 👋
 
-### Computer Science Student | AI/ML & Full-Stack Developer
+### Information Science & Engineering Student | AI/ML & Full-Stack Development Enthusiast
 
-I'm a Computer Science student interested in building practical software and AI-powered applications.
+I'm Archit Nadiger, an Information Science and Engineering student at **Bapuji Institute of Engineering and Technology (BIET), Davanagere**.
 
-I enjoy working on real-world problems using machine learning, web development, and modern software technologies.
+I'm interested in **Artificial Intelligence, Machine Learning, Full-Stack Development, and Software Engineering**. I enjoy learning new technologies and building practical projects that solve real-world problems.
 
 ---
 
-## 🚀 About Me
+## 🎓 About Me
 
-- 🎓 Computer Science Student
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 🌐 Interested in Full-Stack Development
-- 🧠 Exploring NLP and Computer Vision
+- 🎓 Pursuing **Information Science & Engineering**
+- 🏫 **Bapuji Institute of Engineering and Technology (BIET), Davanagere**
+- 🤖 Interested in **Artificial Intelligence & Machine Learning**
+- 🌐 Interested in **Full-Stack Development**
+- 🧠 Exploring **NLP & Computer Vision**
 - 💻 Building practical and real-world projects
-- 📚 Continuously learning and improving my development skills
+- 📚 Continuously learning new technologies
+- 💼 Looking for opportunities to gain real-world software development experience
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
-### Languages
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -50,7 +52,7 @@ I enjoy working on real-world problems using machine learning, web development, 
 
 ### 🏙️ Civic AI — AI Complaint Management System
 
-An AI-powered complaint management platform designed to help citizens submit, analyze, and track civic complaints.
+An AI-powered complaint management system designed to help citizens submit, analyze, and track civic complaints.
 
 ### Key Features
 
@@ -59,7 +61,7 @@ An AI-powered complaint management platform designed to help citizens submit, an
 - 🧠 Sentiment and severity analysis
 - 📍 Location-based complaint registration
 - 🌐 Multi-language support
-- 🔄 Real-time complaint tracking
+- 🔄 Complaint tracking
 - 🚨 Automatic escalation
 - 💬 AI chatbot
 - 🕵️ Anonymous complaint submission
@@ -72,24 +74,25 @@ An AI-powered complaint management platform designed to help citizens submit, an
 
 ---
 
-## 📌 Currently Learning
+## 📚 Currently Learning
 
-- Advanced Machine Learning
-- AI Application Development
-- Full-Stack Development
+- Artificial Intelligence & Machine Learning
+- Full-Stack Web Development
+- Natural Language Processing
+- Computer Vision
+- Data Structures & Algorithms
 - Cloud Deployment
-- Software Engineering Practices
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 My Goals
 
-- 🚀 Build and deploy more real-world projects
-- 🤖 Develop practical AI applications
-- 💼 Get my first software development internship
+- 🚀 Build and deploy real-world software projects
+- 🤖 Develop practical AI-powered applications
+- 💼 Gain experience through a software development internship
 - 🌐 Improve my full-stack development skills
 - 🧠 Strengthen my problem-solving and DSA skills
-- 🤝 Contribute to open-source projects
+- 🤝 Contribute to meaningful projects and open-source
 
 ---
 
