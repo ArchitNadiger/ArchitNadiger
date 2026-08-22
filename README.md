@@ -70,7 +70,7 @@ An AI-powered complaint management system designed to help citizens submit, anal
 
 **Python • Flask • TensorFlow • Scikit-learn • SQLite • JavaScript**
 
-🔗 **Repository:** [View Project](https://github.com/ArchitNadiger/Complaint-system)
+🔗 **Repository:** [View Project](https://github.com/ArchitNadiger/CivicAI_2.0)
 
 ---
 
